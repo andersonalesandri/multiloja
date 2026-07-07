@@ -1,0 +1,15 @@
+Conta Shopify
+
+CNAME
+WWW
+Valor: shops.myshopify.com.
+
+Loja01
+TXT
+shopify_verification
+01HW5JJ343JB2J7PFQ6M9Z68NE
+
+Loja02
+TXT
+shopify_verification
+01HWAWEZ6SY0565PGKR5ET8B51

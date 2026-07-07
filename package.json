@@ -1,0 +1,14 @@
+{
+  "name": "multiloja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiloja - Dropshipping",
+  "scripts": {
+    "sync:ide": "node .aios-core/generate-greeting.js",
+    "sync:ide:check": "node .aios-core/generate-greeting.js aios-master",
+    "sync:skills:codex": "echo \"Skills sync not configured\"",
+    "sync:skills:codex:global": "echo \"Global skills sync not configured\"",
+    "validate:structure": "node -e \"const d=['.aios-core','docs/stories','docs/prd','docs/architecture','docs/guides','bin','packages','tests'];d.forEach(p=>require('fs').existsSync(p)||console.error('Faltando: '+p));console.log('Validacao concluida')\"",
+    "validate:agents": "node -e \"const a=['aios-master','architect','dev','qa','pm','po','sm','analyst','devops','data-engineer','ux-design-expert','squad-creator'];const b='.aios-core/development/agents/';a.forEach(f=>require('fs').existsSync(b+f+'.md')||console.error('Faltando: '+f));console.log('Validacao de agentes concluida')\""
+  }
+}

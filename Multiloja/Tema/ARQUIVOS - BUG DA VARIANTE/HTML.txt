@@ -1,0 +1,12 @@
+<div class="price-list-page-product">
+  {%- if selected_variant.compare_at_price > selected_variant.price -%}
+    <span class="price-compare-page-product" style="color: var(--color-price-discount);">{{ selected_variant.compare_at_price | money_without_trailing_zeros }}</span>
+    <span class="price-page-product"><span>{{ selected_variant.price | money_without_trailing_zeros }} <span class="product-label product-label--on-sale discount-tag">-{{ selected_variant.compare_at_price | minus:selected_variant.price | times:100 | divided_by:selected_variant.compare_at_price }}%</span></span></span>
+  {%- else -%}
+  <span class="price-page-product">{{ selected_variant.price | money_without_trailing_zeros }}</span>
+  {%- endif -%}          
+</div> 
+  <p class="installment-page-product">ou em <b>12x</b> de <span>{{ product.price | times: 1.2161| divided_by: 12 | round:2 | money }}</span></p>
+  {%- if selected_variant.compare_at_price > selected_variant.price -%}
+    <span class="money-saving">Desconto de <span>&nbsp{{ selected_variant.compare_at_price | minus: selected_variant.price | money }}</span></span>
+{%- endif -%} 
