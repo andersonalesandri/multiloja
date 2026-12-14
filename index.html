@@ -85,9 +85,29 @@
   .oferta .btn{display:block;background:#08b81a;border-radius:999px;text-transform:uppercase}
   .oferta .nota{color:#c9ced6}
 
-  details{background:#fff;border:1px solid #e8dfca;border-radius:12px;padding:16px 20px;max-width:720px;margin:0 auto 12px}
-  summary{cursor:pointer;font-weight:700}
-  details p{margin-top:10px;color:var(--suave)}
+  /* Garantia */
+  .garantia{background:#fff;color:#000;text-align:center}
+  .garantia .wrap{max-width:720px}
+  .garantia .cabeza{display:flex;align-items:center;justify-content:center;gap:28px;margin-bottom:30px}
+  .garantia .selo{width:170px;height:170px;flex:none;filter:drop-shadow(0 8px 14px rgba(0,0,0,.25))}
+  .garantia h2{margin:0;text-align:left;font-weight:500;font-size:clamp(2rem,5.5vw,2.9rem);max-width:330px}
+  .garantia h3{font:800 clamp(1.6rem,4.8vw,2.3rem)/1.25 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin-bottom:26px}
+  @media(max-width:600px){.garantia .cabeza{flex-direction:column;gap:18px}.garantia h2{text-align:center}}
+
+  /* FAQ escuro */
+  .faq{background:radial-gradient(circle at 8% 0%,rgba(201,152,47,.22),transparent 36%),radial-gradient(circle at 100% 100%,rgba(59,100,200,.22),transparent 40%),#0d111c;color:#fff}
+  .faq .wrap{max-width:760px}
+  .faq .intro{text-align:center;margin-bottom:34px}
+  .faq h2{margin:10px 0 14px}
+  .faq .intro p{color:#aeb6c9;margin-bottom:24px}
+  .faq details{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;margin-bottom:12px;transition:border-color .25s,background .25s}
+  .faq details[open]{background:rgba(255,255,255,.09);border-color:rgba(240,205,117,.6)}
+  .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-weight:700;padding:19px 22px;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid rgba(240,205,117,.5);color:var(--oro2);background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor);background-size:12px 2px,2px 12px;background-position:center;background-repeat:no-repeat;transition:transform .3s,background-color .3s,color .3s}
+  .faq details[open] summary::after{transform:rotate(45deg);background-color:var(--oro2);color:#14213d}
+  .faq summary:focus-visible{outline:3px solid var(--oro2);outline-offset:2px;border-radius:14px}
+  .faq details p{padding:0 22px 20px;color:#c3cadb}
 
   footer{background:#0e1830;color:#9aa3ba;font-size:.85rem;text-align:center;padding:36px 20px}
   footer a{color:#c6cde0}
@@ -266,15 +286,51 @@
   </div>
 </section>
 
-<section>
+<section class="garantia">
   <div class="wrap">
-    <h2>Preguntas frecuentes</h2>
-    <p class="sub">Antes de comprar.</p>
-    <details><summary>¿Recibo un libro impreso?</summary><p>No. Todo el material es digital, en PDF.</p></details>
-    <details><summary>¿Cómo lo recibo?</summary><p>Cuando se confirma el pago, la plataforma envía el acceso a tu correo.</p></details>
-    <details><summary>¿Necesito haber estudiado teología?</summary><p>No. Puedes usarlo aunque estés comenzando a leer la Biblia.</p></details>
-    <details><summary>¿Cubre toda la Biblia?</summary><p>Los materiales principales se centran en Génesis, Éxodo, Levítico y Josué. Los bonos tratan otros temas bíblicos.</p></details>
-    <details><summary>¿Puedo pedir reembolso?</summary><p>Sí, dentro de los 7 días posteriores a la compra.</p></details>
+    <div class="cabeza">
+      <svg class="selo" viewBox="0 0 200 200" role="img" aria-label="Garantía de satisfacción de 7 días">
+        <defs>
+          <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset=".5" stop-color="#f2b820"/><stop offset="1" stop-color="#b97d0c"/></linearGradient>
+          <path id="arriba" d="M36 100a64 64 0 0 1 128 0"/>
+          <path id="abajo" d="M24 100a76 76 0 0 0 152 0"/>
+        </defs>
+        <polygon points="100.0,2.0 107.8,11.3 117.0,3.5 123.0,14.0 133.5,7.9 137.6,19.3 149.0,15.1 151.0,27.1 163.0,24.9 162.9,37.1 175.1,37.0 172.9,49.0 184.9,51.0 180.7,62.4 192.1,66.5 186.0,77.0 196.5,83.0 188.7,92.2 198.0,100.0 188.7,107.8 196.5,117.0 186.0,123.0 192.1,133.5 180.7,137.6 184.9,149.0 172.9,151.0 175.1,163.0 162.9,162.9 163.0,175.1 151.0,172.9 149.0,184.9 137.6,180.7 133.5,192.1 123.0,186.0 117.0,196.5 107.8,188.7 100.0,198.0 92.2,188.7 83.0,196.5 77.0,186.0 66.5,192.1 62.4,180.7 51.0,184.9 49.0,172.9 37.0,175.1 37.1,162.9 24.9,163.0 27.1,151.0 15.1,149.0 19.3,137.6 7.9,133.5 14.0,123.0 3.5,117.0 11.3,107.8 2.0,100.0 11.3,92.2 3.5,83.0 14.0,77.0 7.9,66.5 19.3,62.4 15.1,51.0 27.1,49.0 24.9,37.0 37.1,37.1 37.0,24.9 49.0,27.1 51.0,15.1 62.4,19.3 66.5,7.9 77.0,14.0 83.0,3.5 92.2,11.3" fill="url(#oro)"/>
+        <circle cx="100" cy="100" r="84" fill="#17130a"/>
+        <circle cx="100" cy="100" r="52" fill="url(#oro)"/>
+        <g fill="#ffd44d" font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="800" font-size="15" letter-spacing="2" text-anchor="middle">
+          <text><textPath href="#arriba" startOffset="50%">GARANTÍA DE</textPath></text>
+          <text><textPath href="#abajo" startOffset="50%">SATISFACCIÓN</textPath></text>
+          <text x="30" y="105">★</text><text x="170" y="105">★</text>
+        </g>
+        <g fill="#17130a" font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="900" text-anchor="middle">
+          <text x="100" y="108" font-size="38">7</text>
+          <text x="100" y="128" font-size="17" letter-spacing="2">DÍAS</text>
+          <text x="100" y="72" font-size="13">★ ★ ★</text>
+        </g>
+      </svg>
+      <h2>Garantía Incondicional de 7 Días</h2>
+    </div>
+    <h3>¿Aún tienes dudas?<br>Tranquilo, tu compra está 100% protegida.</h3>
+    <p>Si por cualquier motivo el contenido no es lo que esperabas, tienes hasta <b>7 días</b> para solicitar el reembolso <b>completo</b>, sin preguntas ni complicaciones.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="intro">
+      <span class="etiqueta">Antes de comprar</span>
+      <h2>Preguntas frecuentes</h2>
+      <p>Lo esencial sobre el material, la entrega y tu garantía.</p>
+      <a class="btn comprar" href="#oferta">Quiero mi Código Divino</a>
+    </div>
+    <div>
+      <details name="faq" open><summary>¿Recibo un libro impreso?</summary><p>No. Todo el material es digital, en PDF.</p></details>
+      <details name="faq"><summary>¿Cómo lo recibo?</summary><p>Cuando se confirma el pago, la plataforma envía el acceso a tu correo.</p></details>
+      <details name="faq"><summary>¿Necesito haber estudiado teología?</summary><p>No. Puedes usarlo aunque estés comenzando a leer la Biblia.</p></details>
+      <details name="faq"><summary>¿Cubre toda la Biblia?</summary><p>Los materiales principales se centran en Génesis, Éxodo, Levítico y Josué. Los bonos tratan otros temas bíblicos.</p></details>
+      <details name="faq"><summary>¿Puedo pedir reembolso?</summary><p>Sí, dentro de los 7 días posteriores a la compra.</p></details>
+    </div>
   </div>
 </section>
 
