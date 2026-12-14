@@ -61,12 +61,29 @@
 
   .mockup{display:block;width:100%;max-width:900px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
 
-  .oferta{max-width:560px;margin:0 auto;background:#fff;color:var(--tinta);border-radius:18px;padding:36px 28px;border-top:8px solid var(--oro);text-align:center}
-  .oferta ul{list-style:none;text-align:left;margin:22px 0}
-  .oferta li{padding:8px 0 8px 28px;border-bottom:1px solid #eee4cf;position:relative}
-  .oferta li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
-  .precio{font:700 3.4rem Georgia,serif;color:var(--noche)}
-  .precio small{font-size:1rem;color:var(--suave)}
+  /* Chamada abaixo dos bônus */
+  .valorado{background:#fff;color:#000;text-align:center}
+  .valorado .wrap{max-width:620px}
+  .valorado h2{font:800 clamp(1.8rem,6vw,2.5rem)/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin-bottom:16px}
+  .valorado p{font-size:1.2rem;margin-bottom:18px}
+  .valorado p b{color:#08a81a}
+  .valorado .btn{background:#08b81a;border-radius:999px;text-transform:uppercase;font-size:1rem;margin-top:8px}
+
+  /* Card de venda */
+  .oferta{max-width:620px;margin:0 auto;background:#1c1d1f;color:#fff;border-radius:18px;overflow:hidden;text-align:center;box-shadow:0 22px 60px rgba(0,0,0,.28)}
+  .oferta img{display:block;width:100%;height:auto}
+  .oferta .cuerpo{padding:32px 26px 38px}
+  .oferta h2{font-weight:500;text-transform:uppercase;font-size:clamp(1.7rem,6vw,2.3rem)}
+  .oferta .por{font-size:1.15rem;margin:8px 0 4px}
+  .precio{display:block;font:800 clamp(2.6rem,10vw,3.6rem)/1.15 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#18c42b}
+  .oferta .moneda{color:#d1d5db;margin-bottom:30px}
+  .oferta h3{font-size:clamp(1.4rem,5vw,1.9rem);font-weight:400}
+  .oferta h3 b{color:#eadfb8;font-weight:500}
+  .oferta ul{list-style:none;text-align:left;margin:20px 0 28px}
+  .oferta li{padding:9px 0 9px 30px;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
+  .oferta li::before{content:"✓";position:absolute;left:0;color:#18c42b;font-weight:700}
+  .oferta .btn{display:block;background:#08b81a;border-radius:999px;text-transform:uppercase}
+  .oferta .nota{color:#c9ced6}
 
   details{background:#fff;border:1px solid #e8dfca;border-radius:12px;padding:16px 20px;max-width:720px;margin:0 auto 12px}
   summary{cursor:pointer;font-weight:700}
@@ -176,7 +193,7 @@
         <div class="marco"><div class="portada">Manual de Interpretación Bíblica<img src="img/bono-manual.png" alt="" onerror="this.remove()"></div></div>
         <span class="num">Bono 1</span>
         <h3>Manual de Interpretación Bíblica</h3>
-        <p>Pautas para leer cada pasaje con atención a su contexto.</p>
+        <p>Una guía clara para interpretar las Escrituras de forma responsable, sin tecnicismos: fundamentos, contexto histórico, errores comunes y ejercicios para tu estudio diario.</p>
         <div class="valor">DE <s>US$ 5,90</s> <strong>GRATIS</strong></div>
       </article>
       <article class="bono">
@@ -184,7 +201,7 @@
         <div class="marco"><div class="portada">Los Milagros de Jesús<img src="img/bono-milagros.png" alt="" onerror="this.remove()"></div></div>
         <span class="num">Bono 2</span>
         <h3>Los Milagros de Jesús</h3>
-        <p>Un repaso por sus milagros para leer y meditar.</p>
+        <p>Los milagros como manifestaciones del amor y la compasión de Dios. Cada uno con su pasaje, contexto, significado espiritual y una reflexión para hoy.</p>
         <div class="valor">DE <s>US$ 3,90</s> <strong>GRATIS</strong></div>
       </article>
       <article class="bono">
@@ -192,7 +209,7 @@
         <div class="marco"><div class="portada">Los 10 Mandamientos<img src="img/bono-mandamientos.png" alt="" onerror="this.remove()"></div></div>
         <span class="num">Bono 3</span>
         <h3>Los 10 Mandamientos</h3>
-        <p>Su historia y cómo llevarlos a la vida diaria.</p>
+        <p>Del monte Sinaí a tu vida cotidiana: su origen histórico, lo que enseña cada mandamiento sobre tu relación con Dios y el prójimo, y cómo aplicarlo hoy.</p>
         <div class="valor">DE <s>US$ 4,90</s> <strong>GRATIS</strong></div>
       </article>
       <article class="bono">
@@ -200,7 +217,7 @@
         <div class="marco"><div class="portada">Historias Bíblicas para la familia<img src="img/bono-historias.png" alt="" onerror="this.remove()"></div></div>
         <span class="num">Bono 4</span>
         <h3>Historias Bíblicas para la familia</h3>
-        <p>Relatos para leer y conversar en casa.</p>
+        <p>Historias narradas de forma clara para compartir en familia. Cada relato trae una enseñanza, una aplicación para el hogar y preguntas para conversar.</p>
         <div class="valor">DE <s>US$ 4,90</s> <strong>GRATIS</strong></div>
       </article>
       <article class="bono">
@@ -208,28 +225,43 @@
         <div class="marco"><div class="portada">Devocionales de Poder<img src="img/bono-devocionales.png" alt="" onerror="this.remove()"></div></div>
         <span class="num">Bono 5</span>
         <h3>Devocionales de Poder</h3>
-        <p>30 días de lectura y reflexión.</p>
+        <p>Un viaje de 30 días para fortalecer tu conexión con Dios: cada día un versículo, una reflexión, una oración guiada y un desafío práctico.</p>
         <div class="valor">DE <s>US$ 3,90</s> <strong>GRATIS</strong></div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="oscuro" id="oferta">
+<section class="valorado">
+  <div class="wrap">
+    <h2>🎉 ¡Todo esto valorado en más de <s>US$ 49</s>…</h2>
+    <p>¡Aprovecha esta oportunidad para profundizar en la Palabra con sabiduría y entendimiento visual!</p>
+    <p>Los 5 bonos van totalmente <b>GRATIS</b> con tu compra.</p>
+    <a class="btn comprar" href="#oferta">Quiero los bonos</a>
+  </div>
+</section>
+
+<section id="oferta">
   <div class="wrap">
     <div class="oferta">
-      <h2>Tu biblioteca completa</h2>
-      <ul>
-        <li>Guía Código Divino</li>
-        <li>Génesis y Éxodo explicados</li>
-        <li>Levítico, versículo por versículo</li>
-        <li>170 bosquejos de Josué</li>
-        <li>30 días de oración</li>
-        <li>Los 5 bonos</li>
-      </ul>
-      <div class="precio">US$ 19,90 <small>pago único</small></div>
-      <p><a class="btn comprar" href="#">Quiero mi Código Divino</a></p>
-      <p class="nota">Garantía de 7 días: si no es para ti, pides el reembolso en la plataforma de pago.</p>
+      <img src="img/oferta-card.jpg" width="1000" height="966" loading="lazy" alt="Código Divino, los materiales principales y los 5 bonos">
+      <div class="cuerpo">
+        <h2>Precio especial de lanzamiento</h2>
+        <p class="por">¡Llévate TODO esto por solo</p>
+        <span class="precio">US$ 9,90</span>
+        <p class="moneda">(Puedes pagar en tu moneda local)</p>
+        <h3>Al acceder hoy a <b>CÓDIGO DIVINO</b>, recibirás:</h3>
+        <ul>
+          <li>Guía Código Divino</li>
+          <li>Génesis y Éxodo, versículo por versículo</li>
+          <li>Levítico, versículo por versículo</li>
+          <li>170 bosquejos de Josué</li>
+          <li>30 días de oración</li>
+          <li>Los 5 bonos gratis</li>
+        </ul>
+        <a class="btn comprar" href="#">Quiero mi Código Divino</a>
+        <p class="nota">Pago único · Garantía de 7 días: si no es para ti, pides el reembolso en la plataforma de pago.</p>
+      </div>
     </div>
   </div>
 </section>
