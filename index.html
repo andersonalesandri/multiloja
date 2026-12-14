@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Código Divino | Biblioteca de estudio bíblico en PDF</title>
+<meta name="description" content="Guías en PDF para preparar tus estudios de Génesis, Éxodo, Levítico y Josué, con un plan de oración de 30 días y 5 bonos.">
+<style>
+  :root{--noche:#14213d;--noche2:#1d2f55;--oro:#c9982f;--oro2:#f0cd75;--papel:#f8f3e8;--tinta:#2a2620;--suave:#6d655a;--verde:#1f7a4d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+  h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;margin-bottom:12px}
+  .sub{text-align:center;color:var(--suave);max-width:620px;margin:0 auto 36px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  .oscuro{background:var(--noche);color:#fff}
+  .oscuro .sub{color:#c6cde0}
+  .btn{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem;padding:17px 34px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.22);text-align:center}
+  .btn:hover{filter:brightness(1.1)}
+  .centro{text-align:center}
+  .nota{font-size:.88rem;margin-top:12px;opacity:.8}
+
+  .hero{background:linear-gradient(160deg,var(--noche),var(--noche2));color:#fff;padding:64px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .etiqueta{color:var(--oro2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+  .hero h1{font-size:clamp(2rem,5.2vw,3.3rem);margin:14px 0 18px}
+  .hero p.lead{font-size:1.12rem;color:#d5dbea;margin-bottom:28px}
+
+  .portada{position:relative;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:linear-gradient(145deg,#2c4273,#0e1830);border:2px solid var(--oro);box-shadow:0 14px 34px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--oro2);font-family:Georgia,serif;font-size:1.15rem}
+  .portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .portada{max-width:320px;width:100%;margin:0 auto;font-size:2rem}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:#fff;border-radius:14px;padding:20px;border:1px solid #e8dfca}
+  .card .portada{margin-bottom:16px}
+  .card h3{font-size:1.2rem;margin-bottom:6px}
+  .card p{color:var(--suave);font-size:.96rem}
+
+  .pasos{counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;list-style:none}
+  .pasos li{counter-increment:p;background:rgba(255,255,255,.07);border-radius:14px;padding:26px}
+  .pasos li::before{content:counter(p);display:block;font:700 2.2rem Georgia,serif;color:var(--oro2)}
+
+  .bonos .card{display:flex;flex-direction:column;text-align:center}
+  .sello{color:var(--verde);font-weight:700;margin-top:auto;padding-top:10px;font-size:.9rem}
+
+  .oferta{max-width:560px;margin:0 auto;background:#fff;color:var(--tinta);border-radius:18px;padding:36px 28px;border-top:8px solid var(--oro);text-align:center}
+  .oferta ul{list-style:none;text-align:left;margin:22px 0}
+  .oferta li{padding:8px 0 8px 28px;border-bottom:1px solid #eee4cf;position:relative}
+  .oferta li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
+  .precio{font:700 3.4rem Georgia,serif;color:var(--noche)}
+  .precio small{font-size:1rem;color:var(--suave)}
+
+  details{background:#fff;border:1px solid #e8dfca;border-radius:12px;padding:16px 20px;max-width:720px;margin:0 auto 12px}
+  summary{cursor:pointer;font-weight:700}
+  details p{margin-top:10px;color:var(--suave)}
+
+  footer{background:#0e1830;color:#9aa3ba;font-size:.85rem;text-align:center;padding:36px 20px}
+  footer a{color:#c6cde0}
+  @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}section{padding:48px 0}.btn{width:100%}}
+  /* 2 colunas no desktop */
+  .grid,.pasos{grid-template-columns:repeat(2,1fr)}
+  .grid>:last-child:nth-child(odd),.pasos>:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 11px)}
+  .grid .card{display:grid;grid-template-columns:130px 1fr;grid-template-rows:auto 1fr;column-gap:18px;text-align:left;align-content:start}
+  .grid .card .portada{grid-row:1/span 2;align-self:start;margin:0;font-size:.9rem;padding:8px}
+  .grid .card .sello{margin:0;align-self:start}
+  .publico .card{display:block;padding:0;overflow:hidden}
+  .publico .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .publico .card div{padding:22px;border-top:5px solid var(--oro)}
+  @media(max-width:760px){
+    .grid,.pasos{grid-template-columns:1fr}
+    .grid>:last-child:nth-child(odd),.pasos>:last-child:nth-child(odd){width:100%}
+    .grid .card{grid-template-columns:100px 1fr}
+    .publico .card{display:block}
+  }
+  .bonos .grid .card{grid-template-columns:1fr 130px;grid-template-rows:auto;align-items:center}
+  .bonos .grid .card .portada{grid-column:2;grid-row:1}
+  .bonos .texto{grid-column:1;grid-row:1}
+  .bonos .num{display:block;font-weight:700;margin-bottom:6px}
+  .bonos .sello{display:block}
+  @media(max-width:760px){.bonos .grid .card{grid-template-columns:1fr 100px}}
+  .portada:has(img){background:none;border:0;box-shadow:none;color:transparent;padding:0}
+  .portada img{object-fit:contain}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="etiqueta">Biblioteca digital en PDF</div>
+      <h1>Abre tu Biblia sabiendo por dónde empezar</h1>
+      <p class="lead">Código Divino reúne guías visuales y bosquejos de Génesis, Éxodo, Levítico y Josué para que prepares tu estudio personal, familiar o de célula con orden y calma.</p>
+      <a class="btn" href="#oferta">Ver todo lo que recibes</a>
+      <p class="nota">Descarga digital · Celular, tablet o computadora</p>
+    </div>
+    <div class="portada">Código Divino<img src="img/principal.png" alt="Portada de Código Divino" onerror="this.remove()"></div>
+  </div>
+</header>
+
+<section style="padding-bottom:0">
+  <div class="wrap centro" style="max-width:760px">
+    <h2>¿Qué es CÓDIGO DIVINO?</h2>
+    <p style="font-size:1.12rem">Es un material exclusivo que te lleva a través de toda la historia de la Biblia con bosquejos visuales, ilustraciones impactantes y explicaciones claras, diseñadas para ayudarte a entender y aplicar la Palabra de Dios como nunca antes.</p>
+    <h3 style="margin:32px 0 8px;font-size:1.4rem">Comprensión profunda</h3>
+    <p>Entenderás mejor los relatos de Génesis, Éxodo, Levítico y Josué, y meditarás en temas como la fe, el perdón y el propósito.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Lo que hay dentro</h2>
+    <p class="sub">Seis materiales principales que puedes leer en el orden que prefieras.</p>
+    <div class="grid">
+      <article class="card"><div class="portada">Código Divino<img src="img/codigo.png" alt="" onerror="this.remove()"></div><h3>Guía Código Divino</h3><p>Reflexiones sobre la fe, el perdón, el propósito y otros temas, con aplicación práctica y afirmaciones.</p></article>
+      <article class="card"><div class="portada">Génesis<img src="img/genesis.png" alt="Portada de Génesis" onerror="this.remove()"></div><h3>Génesis, versículo por versículo</h3><p>Los comienzos, explicados paso a paso.</p></article>
+      <article class="card"><div class="portada">Éxodo<img src="img/exodo.png" alt="Portada de Éxodo" onerror="this.remove()"></div><h3>Éxodo, versículo por versículo</h3><p>La salida de Egipto y el camino por el desierto.</p></article>
+      <article class="card"><div class="portada">Levítico<img src="img/levitico.png" alt="" onerror="this.remove()"></div><h3>Levítico, versículo por versículo</h3><p>Un libro que muchos saltan, desglosado para que lo sigas sin perderte.</p></article>
+      <article class="card"><div class="portada">170 bosquejos de Josué<img src="img/josue.png" alt="" onerror="this.remove()"></div><h3>170 bosquejos de Josué</h3><p>Puntos de partida para clases, prédicas y reuniones en casa.</p></article>
+      <article class="card"><div class="portada">30 días de oración<img src="img/oracion.png" alt="" onerror="this.remove()"></div><h3>30 días de oración</h3><p>Una lectura breve cada día para acompañar el estudio con oración.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="oscuro">
+  <div class="wrap">
+    <h2>Cómo usarlo en tu semana</h2>
+    <p class="sub">Una forma sencilla de avanzar sin abrumarte.</p>
+    <ol class="pasos">
+      <li><h3>Elige un libro</h3><p>Empieza por el que estés leyendo o el que vayas a enseñar.</p></li>
+      <li><h3>Lee el pasaje y la guía</h3><p>Primero la Biblia, después la explicación, y anota tus preguntas.</p></li>
+      <li><h3>Compártelo</h3><p>Lleva un bosquejo a tu mesa familiar, tu clase o tu célula.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="publico">
+  <div class="wrap">
+    <h2>¿Para quién es?</h2>
+    <p class="sub">Para estudiar a solas o para compartir con otros.</p>
+    <div class="grid">
+      <article class="card"><img src="img/publico-maestros.jpg" alt="" onerror="this.remove()"><div><h3>Maestros y pastores</h3><p>Ideas de partida para preparar tu clase o tu mensaje de la semana.</p></div></article>
+      <article class="card"><img src="img/publico-nuevos.jpg" alt="" onerror="this.remove()"><div><h3>Quienes empiezan a leer la Biblia</h3><p>Una guía a tu lado para avanzar sin sentirte perdido.</p></div></article>
+      <article class="card"><img src="img/publico-familias.jpg" alt="" onerror="this.remove()"><div><h3>Familias</h3><p>Material para leer y conversar juntos en casa.</p></div></article>
+      <article class="card"><img src="img/publico-lideres.jpg" alt="" onerror="this.remove()"><div><h3>Líderes de célula</h3><p>Bosquejos para organizar la reunión y abrir el diálogo.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="bonos">
+  <div class="wrap">
+    <h2>5 bonos incluidos</h2>
+    <p class="sub">Llegan junto con tu compra, sin costo adicional.</p>
+    <div class="grid">
+      <article class="card"><div class="portada">Manual de Interpretación Bíblica<img src="img/bono-manual.png" alt="" onerror="this.remove()"></div><div class="texto"><span class="num">🎁 Bono 1</span><h3>Manual de Interpretación Bíblica</h3><p>Pautas para leer cada pasaje con atención a su contexto.</p><span class="sello">Incluido sin costo</span></div></article>
+      <article class="card"><div class="portada">Los Milagros de Jesús<img src="img/bono-milagros.png" alt="" onerror="this.remove()"></div><div class="texto"><span class="num">🎁 Bono 2</span><h3>Los Milagros de Jesús</h3><p>Un repaso por sus milagros para leer y meditar.</p><span class="sello">Incluido sin costo</span></div></article>
+      <article class="card"><div class="portada">Los 10 Mandamientos<img src="img/bono-mandamientos.png" alt="" onerror="this.remove()"></div><div class="texto"><span class="num">🎁 Bono 3</span><h3>Los 10 Mandamientos</h3><p>Su historia y cómo llevarlos a la vida diaria.</p><span class="sello">Incluido sin costo</span></div></article>
+      <article class="card"><div class="portada">Historias Bíblicas para la familia<img src="img/bono-historias.png" alt="" onerror="this.remove()"></div><div class="texto"><span class="num">🎁 Bono 4</span><h3>Historias Bíblicas para la familia</h3><p>Relatos para leer y conversar en casa.</p><span class="sello">Incluido sin costo</span></div></article>
+      <article class="card"><div class="portada">Devocionales de Poder<img src="img/bono-devocionales.png" alt="" onerror="this.remove()"></div><div class="texto"><span class="num">🎁 Bono 5</span><h3>Devocionales de Poder</h3><p>30 días de lectura y reflexión.</p><span class="sello">Incluido sin costo</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="oscuro" id="oferta">
+  <div class="wrap">
+    <div class="oferta">
+      <h2>Tu biblioteca completa</h2>
+      <ul>
+        <li>Guía Código Divino</li>
+        <li>Génesis y Éxodo explicados</li>
+        <li>Levítico, versículo por versículo</li>
+        <li>170 bosquejos de Josué</li>
+        <li>30 días de oración</li>
+        <li>Los 5 bonos</li>
+      </ul>
+      <div class="precio">US$ 9,90 <small>pago único</small></div>
+      <p><a class="btn comprar" href="#">Quiero mi Código Divino</a></p>
+      <p class="nota">Garantía de 7 días: si no es para ti, pides el reembolso en la plataforma de pago.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <p class="sub">Antes de comprar.</p>
+    <details><summary>¿Recibo un libro impreso?</summary><p>No. Todo el material es digital, en PDF.</p></details>
+    <details><summary>¿Cómo lo recibo?</summary><p>Cuando se confirma el pago, la plataforma envía el acceso a tu correo.</p></details>
+    <details><summary>¿Necesito haber estudiado teología?</summary><p>No. Puedes usarlo aunque estés comenzando a leer la Biblia.</p></details>
+    <details><summary>¿Cubre toda la Biblia?</summary><p>Los materiales principales se centran en Génesis, Éxodo, Levítico y Josué. Los bonos tratan otros temas bíblicos.</p></details>
+    <details><summary>¿Puedo pedir reembolso?</summary><p>Sí, dentro de los 7 días posteriores a la compra.</p></details>
+  </div>
+</section>
+
+<footer>
+  <p>Código Divino · Vendido por [TU NOMBRE O EMPRESA] · [TU CORREO DE CONTACTO]</p>
+  <p><a href="#">Política de privacidad</a> · <a href="#">Términos de uso</a></p>
+</footer>
+
+<script>
+  // Cole aqui o SEU link de checkout (Hotmart ou Kiwify)
+  var CHECKOUT = "";
+  if (CHECKOUT) document.querySelectorAll(".comprar").forEach(function (a) { a.href = CHECKOUT; });
+</script>
+</body>
+</html>
