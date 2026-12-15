@@ -45,7 +45,10 @@
 
   /* Bônus */
   .bonos{color:#fff;background:radial-gradient(circle at 15% 35%,rgba(201,152,47,.55),transparent 32%),radial-gradient(circle at 85% 45%,rgba(59,100,200,.55),transparent 34%),radial-gradient(circle at 50% 90%,rgba(150,70,160,.4),transparent 32%),#0d111c}
-  .bonos .sub{color:#d1d5db}
+  .bonos .sub{color:#d1d5db;max-width:640px;margin-left:auto;margin-right:auto}
+  .bonos h2,.bonos .sub{text-align:center}
+  .bonos h2{text-transform:uppercase}
+  .bonos h2 em{font-style:normal;color:#ffc400}
   .bonos-lista{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
   .bono{position:relative;display:flex;flex-direction:column;width:min(100%,316px);background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 36px rgba(0,0,0,.35);border-radius:16px;padding:24px;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}
   .bono:hover{transform:translateY(-6px);background:rgba(255,255,255,.11);border-color:rgba(240,205,117,.6)}
@@ -210,8 +213,8 @@
 
 <section class="bonos">
   <div class="wrap">
-    <h2>5 bonos exclusivos gratis</h2>
-    <p class="sub">Valorados en <s>US$ 23,50</s>. Hoy van incluidos con tu compra.</p>
+    <h2>¡Bonos exclusivos por<br><em>tiempo limitado</em>!</h2>
+    <p class="sub">Al adquirir <b>CÓDIGO DIVINO</b> hoy, recibirás totalmente <b>GRATIS</b> estos 5 regalos exclusivos, valorados en <s>US$ 23,50</s>, que complementarán tu estudio y crecimiento espiritual:</p>
     <div class="bonos-lista">
       <article class="bono">
         <span class="gratis">GRATIS</span>
