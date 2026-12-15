@@ -41,6 +41,12 @@
   .pasos{counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;list-style:none}
   .pasos li{counter-increment:p;background:rgba(255,255,255,.07);border-radius:14px;padding:26px}
   .pasos li::before{content:counter(p);display:block;font:700 2.2rem Georgia,serif;color:var(--oro2)}
+  .semana{background:linear-gradient(rgba(10,14,26,.35),rgba(10,14,26,.6)),url(img/hero-fondo.jpg) center/cover no-repeat}
+  .semana h2{font-size:clamp(1.8rem,5vw,2.8rem);text-transform:uppercase;letter-spacing:.01em}
+  .semana .sub{color:#f1f3f9;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+  .semana h2 em{font-style:normal;color:#ffc400}
+  .semana h2::after{content:"";display:block;width:84px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--oro),var(--oro2));margin:16px auto 0}
+  .semana .pasos li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 
 
   /* Bônus */
@@ -186,9 +192,9 @@
   </div>
 </section>
 
-<section class="oscuro">
+<section class="oscuro semana">
   <div class="wrap">
-    <h2>Cómo usarlo en tu semana</h2>
+    <h2>Cómo usarlo en <em>tu semana</em></h2>
     <p class="sub">Una forma sencilla de avanzar sin abrumarte.</p>
     <ol class="pasos">
       <li><h3>Elige un libro</h3><p>Empieza por el que estés leyendo o el que vayas a enseñar.</p></li>
